@@ -49,7 +49,7 @@ const SLIDES = [
   {
     type: "video",
     src: "https://storage.googleapis.com/lauken_web/lauken-web/proyectos/videos/la-brisa/banner-video-la-brisa.mp4",
-    title: "Desde $60.000.000",
+    title: "Desde $50.000.000",
     description: "34 parcelas de 5.000 m² con Rol propio",
     customLogo: logolabrisa,
     href: "/la-brisa",
