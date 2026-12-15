@@ -33,7 +33,7 @@ const laBrisa = {
     title: {
       logo: logo,
       video: 'https://storage.googleapis.com/lauken_web/lauken-web/proyectos/videos/la-brisa/banner-video-la-brisa.mp4',
-      brochurePdf: 'https://storage.googleapis.com/bucket-launken/costapulin/Lauken_CC3.pdf',
+      brochurePdf: 'https://storage.googleapis.com/lauken_web/lauken-web/Brochure/La-Brisa/Brochure%20La%20Brisa.pdf',
       showBrochureButton: true,
       precio: 'Parcelas desde $50.000.000',
       texto1: '34 parcelas de 5.000 𝗺² con Rol propio',
@@ -66,7 +66,7 @@ const laBrisa = {
       enabled: true,
       mocap: mocap,
       fondo: fondo,
-      link: 'https://storage.googleapis.com/bucket-launken/brochure/BrochureSR.pdf',
+      link: 'https://storage.googleapis.com/lauken_web/lauken-web/Brochure/La-Brisa/Brochure%20La%20Brisa.pdf',
     },
     
     mapa: {
