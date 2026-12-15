@@ -11,6 +11,7 @@ import g7 from '../../assets/projects/Praderas/galeria/7.jpg';
 import g8 from '../../assets/projects/Praderas/galeria/8.jpg';
 import g9 from '../../assets/projects/Praderas/galeria/9.jpg';
 import atributosImg from '../../assets/projects/Praderas/atributosPraderas.jpg';
+import mocap from '../../assets/projects/Praderas/mockupPraderas.webp';
 
 const praderas = {
   id: 'praderas',
@@ -31,8 +32,8 @@ const praderas = {
     title: {
       logo: logo,
       video: 'https://storage.googleapis.com/lauken_web/lauken-web/proyectos/videos/praderas/BANNER%20PRADERAS%20v2.mp4',
-      brochurePdf: null,
-      showBrochureButton: false,
+      brochurePdf: 'https://storage.googleapis.com/lauken_web/lauken-web/Brochure/Praderas/Brochure%20Praderas.pdf',
+      showBrochureButton: true,
       precio: '76 parcelas desde $44.900.000',
       texto1: 'Terrenos de 5.000 m² y 10.000 m², con Rol Propio y a solo 10 minutos del Lago',
       texto2: '',
@@ -62,10 +63,10 @@ const praderas = {
     galeria: [g1, g2, g3, g4, g5, g6, g7, g8, g9],
 
     folleto: {
-      enabled: false,
-      mocap: null,
-      fondo: null,
-      link: null,
+      enabled: true,
+      mocap: mocap,
+      fondo: g1,
+      link: 'https://storage.googleapis.com/lauken_web/lauken-web/Brochure/Praderas/Brochure%20Praderas.pdf',
     },
 
     mapa: {
