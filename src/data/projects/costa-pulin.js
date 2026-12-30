@@ -60,7 +60,7 @@ const costaPulin = {
     // Tour Virtual 360
     webPreview: {
       enabled: true,
-      url: 'https://www.lanube360.com/costa-pulin/',
+      url: 'https://inmobiliaria-lauken.tumasterplan.cl/costa-pulin/',
     },
     
     // Atributos (tipo: 'icons' o 'image')
